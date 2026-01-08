@@ -1,1 +1,1 @@
-### Chapter 8 - 02 ### (Markdown)
+### Chapter 8 - 02 (Markdown)
